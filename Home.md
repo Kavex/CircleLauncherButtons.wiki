@@ -17,7 +17,7 @@ Photoshop Template https://github.com/Kavex/CircleLauncherButtons/blob/master/Te
 
 ![](http://i.imgur.com/yqmj11w.png)
 
-6. Check stroke from the list. Select the fill color you want and the stroke size. I suggest a size of 4. Press OK when don't
+6. Check stroke from the list. Select the fill color you want and the stroke size. I suggest a size of 4. Press OK when done.
 
 ![](http://i.imgur.com/Ms3LEPm.png)
 
