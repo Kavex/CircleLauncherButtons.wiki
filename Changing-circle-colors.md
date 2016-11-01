@@ -1,1 +1,1 @@
-[Previous](https://github.com/Kavex/CircleLauncherButtons/wiki/Download-zip-from-Github) - [Next]()
+[Previous](https://github.com/Kavex/CircleLauncherButtons/wiki/Download-zip-from-Github) - [Next](https://github.com/Kavex/CircleLauncherButtons/wiki/Adding-logo-to-circles)
