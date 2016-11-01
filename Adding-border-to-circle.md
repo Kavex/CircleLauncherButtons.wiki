@@ -1,0 +1,1 @@
+[Previous](https://github.com/Kavex/CircleLauncherButtons/wiki/Adding-logo-to-circles) 
