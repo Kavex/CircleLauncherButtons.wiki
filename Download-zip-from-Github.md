@@ -8,4 +8,4 @@
 
 Extract the zip anywhere you would like it. You'll be needing the Template.psd from it. 
 
-[Previous](https://github.com/Kavex/CircleLauncherButtons/wiki) - [Next]()
+[Previous](https://github.com/Kavex/CircleLauncherButtons/wiki) - [Next](https://github.com/Kavex/CircleLauncherButtons/wiki/Changing-circle-colors)
