@@ -6,4 +6,6 @@
 
 ![http://i.imgur.com/5Ja4SFt.png](http://i.imgur.com/5Ja4SFt.png)
 
+Extract the zip anywhere you would like it. You'll be needing the Template.psd from it. 
+
 [Previous](https://github.com/Kavex/CircleLauncherButtons/wiki) - [Next]()
