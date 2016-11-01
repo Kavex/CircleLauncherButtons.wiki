@@ -1,1 +1,1 @@
-[Previous](https://github.com/Kavex/CircleLauncherButtons/wiki/Changing-circle-colors) - [Next](https://github.com/Kavex/CircleLauncherButtons/wiki/Download-zip-from-Github)
+[Previous](https://github.com/Kavex/CircleLauncherButtons/wiki/Changing-circle-colors) - [Next]()
