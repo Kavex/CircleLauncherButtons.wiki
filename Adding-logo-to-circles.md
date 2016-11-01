@@ -1,1 +1,1 @@
-[Previous](https://github.com/Kavex/CircleLauncherButtons/wiki/Changing-circle-colors) - [Next]()
+[Previous](https://github.com/Kavex/CircleLauncherButtons/wiki/Changing-circle-colors) - [Next](https://github.com/Kavex/CircleLauncherButtons/wiki/Adding-border-to-circle)
