@@ -4,4 +4,6 @@
 
 3. Click on Download ZIP
 
-[Previous]() [Next]()
+![http://i.imgur.com/5Ja4SFt.png](http://i.imgur.com/5Ja4SFt.png)
+
+[Previous](https://github.com/Kavex/CircleLauncherButtons/wiki) - [Next]()
