@@ -14,8 +14,10 @@ I found a lovely one here I'll be using http://www.deviantart.com/art/Anime-Fold
 
 ![http://i.imgur.com/jiUsHxY.png](http://i.imgur.com/jiUsHxY.png)
 
-* Once you have it in place click on the move tool one more time and it should ash you to place it.
+* You might need to move it around until it fits perfect and once it is just click on the Move Tool again and a prompt will pop up asking to place it. Go right ahead. 
 
 * Go ahead and repeat the steps for the other images 
+
+![http://i.imgur.com/aoQjcNK.png](http://i.imgur.com/aoQjcNK.png)
 
 [Previous](https://github.com/Kavex/CircleLauncherButtons/wiki/Changing-circle-colors) - [Next](https://github.com/Kavex/CircleLauncherButtons/wiki/Adding-border-to-circle)
