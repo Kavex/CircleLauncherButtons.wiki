@@ -9,29 +9,6 @@
 
 ----------
 
-Photoshop Template https://github.com/Kavex/CircleLauncherButtons/blob/master/Template.psd
-
-* Open the Template in Photoshop
-* Select Circle side tool from the tool bar 
-
-![](http://i.imgur.com/yc4n3RX.png)
- 
-* Select Circle 1 from the side tool bar. 
-
-![](http://i.imgur.com/i7NUrkh.png)
-
-* Select the fill color from the top tool bar and change it to the color you want.
-
-![](http://i.imgur.com/o7LzVgT.png)
-
-5. Right click Circle 1 from the side tool bar and select blending options
-
-![](http://i.imgur.com/yqmj11w.png)
-
-6. Check stroke from the list. Select the fill color you want and the stroke size. I suggest a size of 4. Press OK when done.
-
-![](http://i.imgur.com/Ms3LEPm.png)
-
 7. Import logo image and resize to fit the box in the middle of the circle
 
 ![](http://i.imgur.com/XrV0Dzh.png)
