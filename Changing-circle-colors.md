@@ -18,9 +18,9 @@
 
 ![http://i.imgur.com/25lWbj5.png](http://i.imgur.com/25lWbj5.png)
 
-* Repeat the steps for the other circles
+* Repeat the steps for the other circles if you want a different color than white when hovering over with the mouse.  
 
-![http://i.imgur.com/oOnXIHg.png](http://i.imgur.com/oOnXIHg.png)
+![http://i.imgur.com/OzvNVRY.png](http://i.imgur.com/OzvNVRY.png)
 
 Just remember that circle 1 is the normal icon and the other two are when you use your mouse. 
 
