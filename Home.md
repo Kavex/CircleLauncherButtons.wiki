@@ -6,3 +6,6 @@
 2. Step 1 - [Change circle colors](https://github.com/Kavex/CircleLauncherButtons/wiki/Changing-circle-colors)
 3. Step 2 - [Adding logo to circles](https://github.com/Kavex/CircleLauncherButtons/wiki/Adding-logo-to-circles)
 4. Step 3 - [Adding border to circle](https://github.com/Kavex/CircleLauncherButtons/wiki/Adding-border-to-circle)
+
+
+This is just a easy simple how-to on making buttons and if this bit confuses you then you need to take a tutorial on how to use photoshop first. 
