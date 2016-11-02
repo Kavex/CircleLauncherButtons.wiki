@@ -20,6 +20,8 @@
 
 * Repeat the steps for the other circles
 
+![http://i.imgur.com/oOnXIHg.png](http://i.imgur.com/oOnXIHg.png)
+
 Just remember that circle 1 is the normal icon and the other two are when you use your mouse. 
 
 [Previous](https://github.com/Kavex/CircleLauncherButtons/wiki/Download-zip-from-Github) - [Next](https://github.com/Kavex/CircleLauncherButtons/wiki/Adding-logo-to-circles)
