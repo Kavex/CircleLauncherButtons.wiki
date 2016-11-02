@@ -8,4 +8,6 @@
 
 Added a stroke to each of the circles 
 
+![http://i.imgur.com/IsDLC6G.png](http://i.imgur.com/IsDLC6G.png)
+
 [Previous](https://github.com/Kavex/CircleLauncherButtons/wiki/Adding-logo-to-circles) 
