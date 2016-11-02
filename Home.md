@@ -11,16 +11,16 @@
 
 Photoshop Template https://github.com/Kavex/CircleLauncherButtons/blob/master/Template.psd
 
-1. Open the Template in Photoshop
-2. Select Circle side tool from the tool bar 
+* Open the Template in Photoshop
+* Select Circle side tool from the tool bar 
 
 ![](http://i.imgur.com/yc4n3RX.png)
  
-3. Select Circle 1 from the side tool bar. 
+* Select Circle 1 from the side tool bar. 
 
 ![](http://i.imgur.com/i7NUrkh.png)
 
-4. Select the fill color from the top tool bar and change it to the color you want.
+* Select the fill color from the top tool bar and change it to the color you want.
 
 ![](http://i.imgur.com/o7LzVgT.png)
 
@@ -40,5 +40,5 @@ Photoshop Template https://github.com/Kavex/CircleLauncherButtons/blob/master/Te
 
 8. Repeat steps for other circles
 
-
+![http://i.imgur.com/oOnXIHg.png](http://i.imgur.com/oOnXIHg.png)
  
