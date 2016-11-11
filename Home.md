@@ -11,3 +11,10 @@
 This is just a easy simple how-to on making buttons and if this bit confuses you then you need to take a tutorial on how to use photoshop first. 
 
 If you would like me to add what you have made into my collection here on github feel free to send me the files at my [deviantart account](http://kavex88.deviantart.com/) or if you know git do a pull request. 
+
+
+
+### Vector Image Sites 
+----------
+[vecteezy](https://www.vecteezy.com/)
+[freepik](http://www.freepik.com/)
