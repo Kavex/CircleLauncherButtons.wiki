@@ -16,5 +16,5 @@ If you would like me to add what you have made into my collection here on github
 
 ### Vector Image Sites 
 ----------
-[vecteezy](https://www.vecteezy.com/)
-[freepik](http://www.freepik.com/)
+* [vecteezy](https://www.vecteezy.com/)
+* [freepik](http://www.freepik.com/)
