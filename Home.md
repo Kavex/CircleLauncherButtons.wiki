@@ -2,7 +2,7 @@
 
 ----------
 
-1. [Download zip from github](https://github.com/Kavex/CircleLauncherButtons/archive/template.zip)
+1. [Download template from template branch](https://github.com/Kavex/CircleLauncherButtons/archive/template.zip)
 2. Step 1 - [Change circle colors](https://github.com/Kavex/CircleLauncherButtons/wiki/Changing-circle-colors)
 3. Step 2 - [Adding logo to circles](https://github.com/Kavex/CircleLauncherButtons/wiki/Adding-logo-to-circles)
 4. Step 3 - [Adding border to circle](https://github.com/Kavex/CircleLauncherButtons/wiki/Adding-border-to-circle)
