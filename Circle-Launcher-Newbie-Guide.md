@@ -4,7 +4,7 @@
 
 3. Open Variables.inc in a text editor, I would suggest ![Notepad++](https://notepad-plus-plus.org)
 
-4. Find the program/game you are looking to use and replace the "C:\Path\To\App.exe" with your exe locatin then save
+4. Find the program/game you are looking to use and replace the "C:\Path\To\App.exe" with your exe location then save
 
 ![](https://i.imgur.com/4WqfrtP.png)
 
